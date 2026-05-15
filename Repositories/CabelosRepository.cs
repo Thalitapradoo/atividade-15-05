@@ -16,5 +16,11 @@ namespace Cabelos_do_Taeyong.Repositories
         {
             return _context.Cabelos.ToList();
         }
+
+        public void Adicionar (Cabelos t)
+        {
+            _context.Cabelos.Add(t);
+            _context.SaveChanges();
+        }
     }
 }

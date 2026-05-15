@@ -129,7 +129,6 @@ C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\rjsmcshtml.dsw
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\scopedcss\bundle\Cabelos do Taeyong.styles.css
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\scopedcss\projectbundle\Cabelos do Taeyong.bundle.scp.css
-C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\compressed\42hqcz334a-{0}-5ipweew5fc-5ipweew5fc.gz
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\compressed\xxpzox659o-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\compressed\mzuf72ebac-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\compressed\envtn93o3t-{0}-shtswce5nr-shtswce5nr.gz
@@ -145,3 +144,5 @@ C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\refint\Cabelos
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\Cabelos do Taeyong.pdb
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\Cabelos do Taeyong.genruntimeconfig.cache
 C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\ref\Cabelos do Taeyong.dll
+C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\Cabelos do Taeyong.sourcelink.json
+C:\Users\52701512867\Desktop\Cabelos do Taeyong\obj\Debug\net10.0\compressed\42hqcz334a-{0}-w7t9onpmgy-w7t9onpmgy.gz

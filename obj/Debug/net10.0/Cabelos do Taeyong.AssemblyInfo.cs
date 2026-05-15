@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Cabelos do Taeyong")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+240537bc496f351ab36ec39a65201b9b04129338")]
 [assembly: System.Reflection.AssemblyProductAttribute("Cabelos do Taeyong")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Cabelos do Taeyong")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
